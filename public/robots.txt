@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Allow: /product
+Allow: /solutions
+Allow: /pricing
+Disallow: /app/
+Disallow: /onboarding
+Disallow: /login
+Disallow: /signup
+
+Sitemap: https://flowpilot-ai.example.com/sitemap.xml
